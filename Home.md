@@ -2,12 +2,12 @@
 
 ## Prerequisites
 
-### MATH 152 – Linear Algebra
+### MATH 152 – Linear Algebra - Said
 
 -	Solving sets of linear equations
 -	Unique, no solution, or multiple solutions
 
-### CHEM 154 – Chemistry
+### CHEM 154 – Chemistry - Victor
 -	Balancing chemical reactions
 -	Thermodynamics (if any)
 
