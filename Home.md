@@ -1,5 +1,7 @@
 ### Write your name beside the module you are working on to ensure there are no conflicts
 
+##Intro to Python and Jupyter
+
 ## Prerequisites
 
 ### MATH 152 – Linear Algebra - Said
