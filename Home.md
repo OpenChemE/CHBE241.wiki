@@ -13,7 +13,7 @@
 -	Balancing chemical reactions
 -	Thermodynamics (if any)
 
-## Module 1: Process Basics - Water purification 
+## Module 1: Process Basics - Water purification - Said
 
 -	Input-Output Diagrams
 -	Conservation of Mass
