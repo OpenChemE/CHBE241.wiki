@@ -15,7 +15,6 @@
 
 ## Module 1: Process Basics - Water purification - Said
 
--	Input-Output Diagrams
 -	Conservation of Mass
 -	Mass flow
 -	Material balances
