@@ -16,6 +16,7 @@ Good starting points:
 ### CHEM 154 – Chemistry - Victor
 -	Balancing chemical reactions
 -	Thermodynamics (if any)
+	-	This package will be useful: https://github.com/CalebBell/thermo
 
 ## Module 1: Process Basics - Water purification - Said
 
