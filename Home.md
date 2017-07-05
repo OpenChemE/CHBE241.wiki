@@ -19,7 +19,7 @@
 -	Flowrate
 -	Material balances
 -	Block Flow Diagrams
-* *  I/O Diagrams
+  *  I/O Diagrams
 -	Mixer
 -	Degrees of Freedom (DOF)
 -	Process economics
