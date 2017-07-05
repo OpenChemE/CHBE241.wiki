@@ -18,8 +18,7 @@
 -	Conservation of Mass
 -	Flowrate
 -	Material balances
-*	Block Flow Diagrams
-  * *  I/O Diagrams
+-	Block Flow Diagrams
 -	Mixer
 -	Degrees of Freedom (DOF)
 -	Process economics
