@@ -1,6 +1,10 @@
 ### Write your name beside the module you are working on to ensure there are no conflicts
 
 ## Intro to Python and Jupyter
+Good starting points:
+
+- [jckantor](https://github.com/jckantor/CBE20255/blob/master/notebooks/Getting%20Started%20with%20Jupyter%20Notebooks%20and%20Python.ipynb)
+-[patrickwalls](https://github.com/patrickwalls/arc-summer-school/blob/master/jupyter-python-scipy-complete.ipynb)
 
 ## Prerequisites
 
