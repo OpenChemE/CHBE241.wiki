@@ -16,7 +16,7 @@
 ## Module 1: Process Basics - Water purification - Said
 
 -	Conservation of Mass
--	Mass and Volumetric Flowrate
+-	Flowrate
 -	Material balances
 -	Block Flow Diagrams
 -	Mixer
