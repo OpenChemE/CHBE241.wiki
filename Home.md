@@ -1,6 +1,6 @@
 ### Write your name beside the module you are working on to ensure there are no conflicts.
 
-## Intro to Python and Jupyter
+## Intro to Python and Jupyter - Said
 Good starting points:
 
 - [jckantor](https://github.com/jckantor/CBE20255/blob/master/notebooks/Getting%20Started%20with%20Jupyter%20Notebooks%20and%20Python.ipynb)
@@ -46,7 +46,7 @@ Good starting points:
 -	Fractional conversion
 -	Yield and selectivity
 
-## Module 3: Separation I
+## Module 3: Separation I - Said
 
 -	Splitter
 -	Recycle
