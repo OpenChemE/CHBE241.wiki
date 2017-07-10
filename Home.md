@@ -46,7 +46,7 @@ Good starting points:
 -	Fractional conversion
 -	Yield and selectivity
 
-## Module 3: Separation I - Said
+## Module 3: Separation I - Victor
 
 -	Splitter
 -	Recycle
