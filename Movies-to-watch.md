@@ -1,4 +1,4 @@
-Can we watch this
+Are we at the movies yet, Lo Ngai To?
 
 ![](http://www.sonypictures.com/movies/arewethereyet/assets/images/onesheet.jpg)
 
