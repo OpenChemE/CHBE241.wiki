@@ -65,7 +65,6 @@ Good starting points:
 
 -	Separators (Distillation columns, LL extractions {note:contradicts above})
 -	Pressure measurement
--	Gauge vs. Abs pressure
 -	Difference between vapour and gas
 -	Gibb’s phase rule
 -	Vapour-Liquid Equilibrium (VLE)
