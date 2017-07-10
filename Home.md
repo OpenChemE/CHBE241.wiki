@@ -61,7 +61,7 @@ Good starting points:
 -	Solid-Vapour Equilibrium
 -	Liquid-Liquid Equilibrium
 
-## Module 4: Separation II (VLE)
+## Module 4: Separation II (VLE) - Said
 
 -	Separators (Distillation columns, LL extractions {note:contradicts above})
 -	Pressure measurement
