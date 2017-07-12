@@ -63,10 +63,10 @@ Good starting points:
 
 ## Module 4: Separation II (VLE) - Said
 
--	Separators (Distillation columns, LL extractions {note:contradicts above})
--	Pressure measurement
+-	Separators (Distillation columns, LL extractions {note:contradicts above}) x
+-	Pressure measurement x
 -	Difference between vapour and gas
--	Gibb’s phase rule
+-	Gibb’s phase rule x
 -	Vapour-Liquid Equilibrium (VLE)
 -	Phase diagrams
 -	Non-ideal gas laws
