@@ -68,7 +68,7 @@ Good starting points:
 -	Difference between vapour and gas x
 -	Gibb’s phase rule x
 -	Vapour-Liquid Equilibrium (VLE) x
--	Phase diagrams
+-	Phase diagrams x
 -	Non-ideal gas laws
 -	Standard cubic feet, and standard flow rates
 -	Raoult’s law x
