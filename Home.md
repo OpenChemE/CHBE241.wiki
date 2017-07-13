@@ -65,17 +65,18 @@ Good starting points:
 
 -	Separators (Distillation columns, LL extractions {note:contradicts above}) x
 -	Pressure measurement x
--	Difference between vapour and gas
+-	Difference between vapour and gas x
 -	Gibb’s phase rule x
--	Vapour-Liquid Equilibrium (VLE)
+-	Vapour-Liquid Equilibrium (VLE) x
 -	Phase diagrams
 -	Non-ideal gas laws
 -	Standard cubic feet, and standard flow rates
--	Raoult’s law
--	Henry’s Law
+-	Raoult’s law x
+-	Henry’s Law x
 -	Antoine equation and vapour pressure
 -	Humidity
--	Dew point
+-	Dew point x
+-       Bubble-point x
 -	Steam Tables
 -	Interpolation
 
