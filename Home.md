@@ -80,8 +80,8 @@ Good starting points:
 -	Humidity
 -	Dew point x
 -	Bubble point x
--	Steam Tables
--	Interpolation
+-	Steam Tables x
+-	Interpolation x
 
 ## Module 5: Non-reactive Energy Balances
 ### Industrial Examples: Beer production, spray drying process, 
