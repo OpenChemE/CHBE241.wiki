@@ -19,7 +19,8 @@ Good starting points:
 -	Thermodynamics (if any)
 	-	This package will be useful: https://github.com/CalebBell/thermo
 
-## Module 1: Process Basics - Industrial Examples: Drinking water purification, wastewater treatment, pulp and paper process - Said
+## Module 1: Process Basics - Said
+### Industrial Examples: Drinking water purification, wastewater treatment, pulp and paper process 
 
 -	Flowrate
 -	Material balances
@@ -30,8 +31,8 @@ Good starting points:
 -	Excel
 -	Unit conversion
 
-## Module 2: Reactors ito
-
+## Module 2: Reactors -  ito
+### Industrial Examples: Pharmaceuticals, heavy oil extraction, 
 
 -	Reactor
 -	Batch, Semi-batch, continuous
@@ -47,6 +48,7 @@ Good starting points:
 -	Yield and selectivity
 
 ## Module 3: Separation I - Victor
+### Industrial Examples: Drywall production, Temperature swing adsorption (Xebec - http://www.xebecinc.com/technology-what-is-psa.php), process involving crystallization
 
 -	Splitter
 -	Recycle
@@ -62,6 +64,7 @@ Good starting points:
 -	Liquid-Liquid Equilibrium
 
 ## Module 4: Separation II (VLE) - Said
+### Industrial Examples: Burnaby oil refinery, some process involving humidity and condensation, L-L extraction process 
 
 -	Separators (Distillation columns, LL extractions {note:contradicts above}) x
 -	Pressure measurement x
@@ -81,6 +84,7 @@ Good starting points:
 -	Interpolation
 
 ## Module 5: Non-reactive Energy Balances
+### Industrial Examples: Beer production, spray drying process, 
 
 -	Energy Balance DOFs
 -	First Law (E= Q+W) and when terms can be neglected
@@ -97,6 +101,7 @@ Good starting points:
 -	Heat of mixing
 
 ## Module 6: Reactive Energy Balances
+### Industrial Examples: Enerkem plant, Chlor-Alkali process, 
 
 -	Heat of reaction/combustion
 -	Hess’ law for heats of reaction
