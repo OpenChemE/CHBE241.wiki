@@ -76,7 +76,7 @@ Good starting points:
 -	Antoine equation and vapour pressure
 -	Humidity
 -	Dew point x
--       Bubble-point x
+-	Bubble point x
 -	Steam Tables
 -	Interpolation
 
