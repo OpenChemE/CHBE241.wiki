@@ -19,7 +19,7 @@ Good starting points:
 -	Thermodynamics (if any)
 	-	This package will be useful: https://github.com/CalebBell/thermo
 
-## Module 1: Process Basics - Water purification - Said
+## Module 1: Process Basics - Industrial Examples: Drinking water purification, wastewater treatment, pulp and paper process - Said
 
 -	Flowrate
 -	Material balances
