@@ -76,8 +76,8 @@ Good starting points:
 -	Standard cubic feet, and standard flow rates
 -	Raoult’s law x
 -	Henry’s Law x
--	Antoine equation and vapour pressure
--	Humidity
+-	Antoine equation and vapour pressure x
+-	Humidity x
 -	Dew point x
 -	Bubble point x
 -	Steam Tables x
