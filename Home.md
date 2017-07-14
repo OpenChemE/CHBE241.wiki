@@ -76,7 +76,7 @@ Good starting points:
 -	Gibb’s phase rule x -  6.2
 -	Vapour-Liquid Equilibrium (VLE) x - leave for now
 -	Phase diagrams x - 6.1
--	Non-ideal gas laws - 5.3-5.5
+-	Non-ideal gas laws x - 5.3-5.5
 -	Standard cubic feet, and standard flow rates - 5.2 
 -	Raoult’s law x - 6.4/6.5
 -	Henry’s Law x - 6.4/6.5
