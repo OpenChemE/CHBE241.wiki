@@ -1,4 +1,4 @@
-## Please put down code snippets that you find useful
+## Please put down code snippets/resources that you find useful
 > also put a title for what it does.
 
 ### How to input an image and change its height and width:
@@ -10,3 +10,6 @@
 
 ###  make block diagrams fast
 [draw.io](https://www.draw.io/)
+
+### delete folders with content
+``` rm -r ../path/to/folder ```
