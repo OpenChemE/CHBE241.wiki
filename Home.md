@@ -77,7 +77,7 @@ Good starting points:
 -	Vapour-Liquid Equilibrium (VLE) x - leave for now
 -	Phase diagrams x - 6.1
 -	Non-ideal gas laws x - 5.3-5.5
--	Standard cubic feet, and standard flow rates - 5.2 
+-	Standard cubic feet, and standard flow rates x - 5.2 
 -	Raoult’s law x - 6.4/6.5
 -	Henry’s Law x - 6.4/6.5
 -	Antoine equation and vapour pressure x - 6.3
