@@ -105,7 +105,7 @@ Good starting points:
 -	Psychrometric charts and spray drying - 8.4d
 -	Heat of mixing - 8.5
 
-## Module 6: Reactive Energy Balances
+## Module 6: Reactive Energy Balances -Said
 ### Industrial Examples: Enerkem plant, Chlor-Alkali process, 
 
 -	Heat of reaction/combustion - 9.1
