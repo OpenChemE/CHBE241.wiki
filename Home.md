@@ -111,7 +111,7 @@ Good starting points:
 -	Heat of reaction/combustion - 9.1
 -	Hess’ law for heats of reaction - 9.2
 -	Heating values (HHV, LHV) - 9.6
--	Heat of reaction method for solving energy balances - 9.3
+-	Heat of reaction and formation methods for solving energy balances - 9.3
 -	Heat of Vapourization/Melting - 8.4
 
 ## Following courses
